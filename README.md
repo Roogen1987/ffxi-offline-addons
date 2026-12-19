@@ -1,6 +1,6 @@
 # FFXI Offline add-ons
 
-Add-ons for **XI: Forever Offline** in one pack: Battle Pilot (auto-combat and the Battle Pilot Desk app), GearSync+, Curio Merchant, Augment Artisan+, VanaBar, PartyFrame, MapFrame, Puppet Heal and a ReShade look. Each one works on its own: install only the ones you want.
+Add-ons for **XI: Forever Offline** in one pack: Battle Pilot (auto-combat and the Battle Pilot Desk app), GearSync+, Curio Merchant, Augment Artisan+, VanaBar, PartyFrame, MapFrame, Puppet Heal, Blue Mage Plus, CatsEye Damage and a ReShade look. Each one works on its own: install only the ones you want.
 
 ## Install (first time, and after every XI Forever Offline update)
 1. Download `GearSync_FriendPack_vX.Y.zip` from the newest [release](../../releases/latest) (the `.sha256` file next to it lets you check the download).
@@ -20,7 +20,7 @@ You can leave any add-on out, for example if you don't use VanaBar:
 - in the **Battle Pilot Desk** (Updates page: one on/off switch per project), or
 - from the pack folder: `GearSync\gsrun.bat after_update.py choices` lists the ids, and `GearSync\gsrun.bat after_update.py choose <id> off` (or `on`) switches one.
 
-A switched-off add-on is not installed or repaired; the others keep working without it. Your choices stay when you unzip a newer pack over the old one.
+CatsEye Damage (damage formulas like CatsEyeXI) starts switched off; turn it on there if you want it. A switched-off add-on is not installed or repaired; the others keep working without it. Your choices stay when you unzip a newer pack over the old one.
 
 ## The Battle Pilot Desk: your hub
 The Battle Pilot Desk is the main place to manage everything: it checks for updates, and from Battle Pilot v0.7.8 it also checks, installs, repairs and removes each project, asking before every step. If it can't find your game folder, use **Find it** or **Browse**.
